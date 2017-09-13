@@ -2,9 +2,11 @@ model1 : client (browser) ->      server(tomcat)       -> oracle rdbms <br>
                                     jsp + dao
                             jsp (hard to reuse/expend)<br>
                             = seperating to html+java<br>
-model2: client (browser) <-> buffer(temp memory)
-                          -> Controller(recieve request from browser) 
-*there are only 2 things to be able to have request from browser, servlet and jsp.
-*servlet(=tomcat) are registered in web.xml 
+
+model2: client (browser) <-> buffer(temp memory)<br>
+                          -> Controller(recieve request from browser) -> Model -> <br>
+
+*there are only 2 things to be able to have request from browser, servlet and jsp.<br>
+*servlet(=tomcat) are registered in web.xml <br>
 
 
