@@ -1,5 +1,5 @@
-model1 : client (browser) ->      server(tomcat)       -> oracle rdbms
-                            jsp (hard to reuse/expend)
-                            = seperating to html+java
+model1 : client (browser) ->      server(tomcat)       -> oracle rdbms <br>
+                            jsp (hard to reuse/expend)<br>
+                            = seperating to html+java<br>
 model2: 
 
